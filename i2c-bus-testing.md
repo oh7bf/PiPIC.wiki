@@ -9,11 +9,11 @@ SCL (GPIO1) ---- GP3
 
 ### typical scanning
 
-To scan all the addresses
+Scan all the addresses
 
 `i2cdetect -y 1`
 
-To scan range of addresses
+Scan range of addresses
 
 `i2cdetect -y 1 0x20 0x26`
 

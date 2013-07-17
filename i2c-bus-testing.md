@@ -17,3 +17,13 @@ To scan range of addresses
 
 `i2cdetect -y 1 0x20 0x26`
 
+### read from address
+
+`i2cdump -y 1 0x26 b`
+
+`i2cget -y 1 0x26`
+
+### write to address (be careful with this)
+
+`i2cset 1 0x26 0 0x00 b`
+

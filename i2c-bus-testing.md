@@ -7,6 +7,14 @@ SDA (GPIO0) ---- GP2/INT
 SCL (GPIO1) ---- GP3
 ```
 
+### setting i2c clock rate
+
+File `/etc/modprobe.d/i2c.conf` has a line for example
+
+```
+options i2c_bcm2708 baudrate=10000
+```
+Comment out `blacklist i2c-bcm2708` from file `raspi-blacklist.conf`.
 ### typical scanning
 
 Scan all the addresses

@@ -1,5 +1,4 @@
-
-# typical wiring RasPi - pic12f675
+### typical wiring RasPi - pic12f675
 
 * 3V3 power ---- Vdd
 * Ground ---- Vss

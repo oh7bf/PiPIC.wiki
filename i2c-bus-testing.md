@@ -1,3 +1,7 @@
+### install i2c tools
+
+[Adafruit tutorial](http://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
+
 ### typical wiring RasPi - pic12f675
 
 ```textile

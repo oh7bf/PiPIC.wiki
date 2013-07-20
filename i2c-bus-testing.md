@@ -41,4 +41,4 @@ Scan range of addresses
 
 `i2cset 1 0x26 0xCC 0x55`
 
-First the chip address '0x26' is given. On positive acknowledgement '0xCC' is sent to the chip followed by '0x55'. This usually means that '0xCC' is a register address inside the chip and '0x55' the data to be written into that resgister.
+First the chip address '0x26' is given. On positive acknowledgement '0xCC' is sent to the chip followed by '0x55'. This usually means that '0xCC' is a register address inside the chip and '0x55' the data to be written into that register.

@@ -25,6 +25,8 @@ Scan all the addresses
 
 `i2cdetect -y 1`
 
+This sends 8 bits (7 bit address and R/_W bit) and checks if the SDA is pulled down by the slave on 9th clock cycle for acknowledgement.
+
 Scan range of addresses
 
 `i2cdetect -y 1 0x20 0x26`
@@ -37,5 +39,6 @@ Scan range of addresses
 
 ### write to address (be careful with this)
 
-`i2cset 1 0x26 0 0x00 b`
+`i2cset 1 0x26 0xCC 0x55`
 
+First the chip address '0x26' is given. On positive acknowledgement '0xCC' is sent to the chip followed by '0x55'. This usually means that '0xCC' is a register address inside the chip and '0x55' the data to be written into that resgister.

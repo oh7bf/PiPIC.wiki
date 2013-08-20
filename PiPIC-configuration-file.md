@@ -24,7 +24,7 @@ i2caddr         equ     H'20'   ; 0xFF use 0x26 instead
 
 If the most significant bit is one on this EEPROM location the default i2c address 0x26 is used instead.
 
-The initial event triggered commands can be stored to the configuration file. This allows for example to program some bit operation on digital output pins when an event occurs. The event can be a sufficiently long low state on one of the digital inputs or a comparator event. These event triggered command bytes are in the EEPROM as follows
+The initial event triggered commands can be stored to the configuration file. This allows for example to program a bit operation on digital output pins when an event occurs. The event can be a sufficiently long low state on one of the digital inputs (key pressed down) or a comparator event. These event triggered command bytes are in the EEPROM as follows
 
 ```textile
 inievent        equ     H'21'   ; 0xFF=event tasks disabled

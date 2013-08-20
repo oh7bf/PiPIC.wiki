@@ -14,4 +14,12 @@ ini_T1CON       equ     H'16'   ; default H'00'
 ini_IOC         equ     H'17'   ; default H'00'
 ```
 
+These are stored as bits inverted to the EEPROM except for the TRISIO initialization.
 
+The i2c chip address is stored to
+
+```
+i2caddr         equ     H'20'   ; 0xFF use 0x26 instead
+```
+
+If the most significant bit is one on this EEPROM location the default i2c address 0x26 is used instead.

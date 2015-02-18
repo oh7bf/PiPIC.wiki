@@ -5,8 +5,8 @@ and [rpp-tlc](http://www.volny.cz/tlc/rpp/). Own printed circuit board was done 
 The same board can supply also +5 V for the PIC testing circuits without Raspi.
 
 The following device tree overlay can be used to set GPIO8 floating without
-pull-up or pull-down. This needed for the hardware interface to work 
-correctly when reading data from the PIC.
+pull-up or pull-down (thanks to fivdi). This is needed for the hardware 
+interface to work correctly when reading data from the PIC.
 
 ```textile
 /dts-v1/;
